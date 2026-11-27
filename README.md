@@ -65,3 +65,20 @@ ITEC102-Final-Project/
 │   └── Screenshot6.png
 └── documentation/
     └── User-Manual.pdf
+```
+
+## Program Screenshots
+
+| 1. Main Menu & Game Modes | 2. Match Format & Registration | 3. 3×3 Board & Match Metrics |
+| :---: | :---: | :---: |
+| <img src="screenshots/Screenshot1.png" width="230" alt="Main Menu and Game Modes"> | <img src="screenshots/Screenshot2.png" width="230" alt="Match Format and Player Registration"> | <img src="screenshots/Screenshot3.png" width="230" alt="3x3 Board and Match Metrics"> |
+
+| 4. In-App User Manual | 5. 5×5 Point Battle Grid | 6. Final Tournament Results |
+| :---: | :---: | :---: |
+| <img src="screenshots/Screenshot4.png" width="230" alt="In-App User Manual"> | <img src="screenshots/Screenshot5.png" width="230" alt="5x5 Point Battle Grid"> | <img src="screenshots/Screenshot6.png" width="230" alt="Final Tournament Results"> |
+
+## How to Run the Code
+1. Open the source file located at `src/Program.cs`.
+2. Copy the code into **OnlineGDB** ([onlinegdb.com](https://onlinegdb.com)) with the language set to **C#**, or open it in **Visual Studio** / **.NET CLI**.
+3. Click **Run** (or execute `dotnet run` in your terminal).
+4. Select a game mode (`1–6`), choose a tournament format (`Best of 3`, `5`, or `10`), enter player names, and follow the on-screen controls (`1–9` for 3×3 modes, `A1–E5` for 5×5 mode, `?` for Manual, `0` to stop early).
