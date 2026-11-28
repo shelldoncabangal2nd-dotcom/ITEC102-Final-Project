@@ -75,7 +75,7 @@ ITEC102-Final-Project/
 
 | 4. In-App User Manual | 5. 5×5 Point Battle Grid | 6. Final Tournament Results |
 | :---: | :---: | :---: |
-| <img src="screenshots/Screenshot4.png" width="230" alt="In-App User Manual"> | <img src="screenshots/Screenshot5.png" width="230" alt="5x5 Point Battle Grid"> | <img src="screenshots/Screenshot6.png" width="230" alt="Final Tournament Results"> |
+| <img src="screenshots/Screenshot4.png" width="230" alt="In-App User Manual"> | <img src="screenshots/Screenshot6.png" width="230" alt="5x5 Point Battle Grid"> | <img src="screenshots/Screenshot5.png" width="230" alt="Final Tournament Results"> |
 
 ## How to Run the Code
 1. Open the source file located at `src/Program.cs`.
